@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="bg" cx="50%" cy="48%" r="70%"><stop offset="0" stop-color="#0c2347"/><stop offset=".75" stop-color="#06101f"/></radialGradient>
+<radialGradient id="in" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#b3122e" stop-opacity=".9"/><stop offset="1" stop-color="#5a0a1a" stop-opacity=".9"/></radialGradient>
+</defs>
+<style>
+.g:not([fill]){fill:none}
+.g{stroke:#d9b45a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ring{opacity:.6;transform-box:fill-box;transform-origin:center;animation:waltz 3s ease-out infinite}
+.r2{animation-delay:.12s}.r3{animation-delay:.24s}
+@keyframes waltz{0%{transform:scale(1);opacity:.35}6%{transform:scale(1.07);opacity:1}30%{transform:scale(1);opacity:.35}
+36%{transform:scale(1.02);opacity:.6}60%{transform:scale(1);opacity:.35}70%{transform:scale(1.02);opacity:.6}100%{transform:scale(1);opacity:.35}}
+.heart{transform-box:fill-box;transform-origin:center;animation:beat 3s ease-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}5%{transform:scale(1.05)}25%{transform:scale(1)}36%{transform:scale(1.012)}50%{transform:scale(1)}70%{transform:scale(1.012)}85%{transform:scale(1)}}
+.dot{fill:#f1d98f;animation:tick 3s ease-out infinite;opacity:.55}
+@keyframes tick{0%,30%,100%{opacity:.4}4%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="400" height="400" fill="url(#bg)"/>
+<!-- rings -->
+<circle class="g ring" cx="200" cy="200" r="100" stroke-width="2"/>
+<circle class="g ring r2" cx="200" cy="200" r="130" stroke-width="1.5" stroke-dasharray="1 0"/>
+<circle class="g ring r3" cx="200" cy="200" r="160" stroke-width="1.5" stroke-dasharray="3 9"/>
+<!-- 3/4 beat marks -->
+<circle class="dot" style="fill:#b3122e" cx="200" cy="25" r="4.5"/>
+<circle class="dot" style="animation-delay:1s" cx="351.6" cy="287.5" r="2.5"/>
+<circle class="dot" style="animation-delay:2s" cx="48.4" cy="287.5" r="2.5"/>
+<g transform="translate(200 196) scale(1.12) translate(-200 -200)"><g class="heart">
+<path d="M200 272c-30-26-68-52-68-96 0-26 20-44 42-44 14 0 24 8 26 22 2-14 12-22 26-22 22 0 42 18 42 44 0 44-38 70-68 96z" fill="url(#in)"/>
+<path class="g" stroke-width="2.5" d="M104 316c34-6 70-24 96-44-30-26-68-52-68-96 0-26 20-44 42-44 14 0 24 8 26 22 2-14 12-22 26-22 22 0 42 18 42 44 0 44-38 70-68 96 22 18 52 32 86 40 10 2 16-6 10-12-5-4-11 0-9 5"/>
+<path class="g" stroke="#f1d98f" stroke-width="1.5" opacity=".7" d="M152 168c0-10 8-20 20-22"/>
+</g></g>
+</svg>

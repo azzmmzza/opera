@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="v" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#efe3c8"/><stop offset="1" stop-color="#e2d2ae"/></radialGradient>
+<filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .16 0 0 0 0 .13 0 0 0 0 .11 0 0 0 .9 -.3"/></filter>
+<path id="b" d="M-20 -2C-13 -10 -6 -9 0 0C6 -9 13 -10 20 -2C13 -5 6 -3 0 5C-6 -3 -13 -5 -20 -2Z" fill="#efe3c8" stroke="#2a211c" stroke-width="2.2" stroke-linejoin="round"/>
+</defs>
+<style>
+.k{fill:none;stroke:#2a211c;stroke-linecap:round;stroke-linejoin:round}
+.o{stroke:#2a211c;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.w{transform-box:fill-box;transform-origin:50% 60%;animation:flap 4s ease-in-out infinite}
+@keyframes flap{0%,40%,100%{transform:scaleY(1)}10%,30%{transform:scaleY(-.45)}20%{transform:scaleY(1)}}
+.flock{animation:drift 12s ease-in-out infinite}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(16px,-10px)}}
+.lost{animation:search 12s ease-in-out infinite}
+@keyframes search{0%,100%{transform:translate(0,0) rotate(0)}28%,44%{transform:translate(-14px,8px) rotate(-14deg)}56%{transform:translate(24px,-18px) rotate(12deg)}74%{transform:translate(14px,-6px) rotate(4deg)}}
+@media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+</style>
+<rect width="400" height="400" fill="#efe3c8"/>
+<rect width="400" height="400" fill="url(#v)"/>
+<!-- night sky -->
+<path d="M40 310C30 150 104 52 210 46C318 44 372 140 360 310Z" fill="#1f2f4a"/>
+<path class="k" stroke-width="3.5" d="M40 300C32 150 104 52 210 46C318 44 372 140 360 300"/>
+<!-- crescent moon -->
+<path class="o" d="M257.7 78.2A46 46 0 1 0 303.6 143.7A40 40 0 0 1 257.7 78.2Z" fill="#b88a3a"/>
+<!-- the flock -->
+<g class="flock">
+<g transform="translate(150 100) scale(1.3)"><use href="#b" class="w"/></g>
+<g transform="translate(198 128) scale(1.1)"><use href="#b" class="w" style="animation-delay:-.5s"/></g>
+<g transform="translate(124 148) scale(1.15)"><use href="#b" class="w" style="animation-delay:-1.1s"/></g>
+<g transform="translate(228 168) scale(.95)"><use href="#b" class="w" style="animation-delay:-1.6s"/></g>
+<g transform="translate(172 184) scale(1)"><use href="#b" class="w" style="animation-delay:-.8s"/></g>
+</g>
+<!-- the lost one and its wandering trail -->
+<path fill="none" stroke="#efe3c8" stroke-width="2.5" stroke-dasharray="2 9" stroke-linecap="round" opacity=".6" d="M98 246C72 236 80 208 106 214C130 220 120 246 142 240C158 234 152 212 166 198"/>
+<g transform="translate(92 252) scale(1.25)"><g class="lost"><use href="#b" class="w" style="animation-duration:5s"/></g></g>
+<!-- rooftops -->
+<path class="o" d="M20 300H56V276H76L90 262L104 276H120V288H150V268H158V254H168V268H186V292H220V270H256V284H284V262L302 248L320 262V290H348V276H384V376C280 390 120 390 20 376Z" fill="#6b1f2a" stroke-width="4"/>
+<path class="k" stroke-width="3" d="M62 276H118M226 270V292M290 262H316"/>
+<g fill="#b88a3a"><rect x="230" y="286" width="10" height="13"/><rect x="298" y="272" width="9" height="11"/><rect x="66" y="290" width="9" height="11"/><rect x="164" y="300" width="9" height="11"/></g>
+<rect width="400" height="400" filter="url(#gr)" opacity=".18"/>
+</svg>

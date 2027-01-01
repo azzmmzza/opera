@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="v" cx="50%" cy="50%" r="71%"><stop offset=".55" stop-color="#efe3c8"/><stop offset="1" stop-color="#e2d2ae"/></radialGradient>
+<filter id="gr" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .16 0 0 0 0 .13 0 0 0 0 .11 0 0 0 .9 -.3"/></filter>
+<path id="st" d="M0-9C1-2 2-1 9 0 2 1 1 2 0 9-1 2-2 1-9 0-2-1-1-2 0-9Z"/>
+</defs>
+<style>
+.k{stroke:#2a211c;stroke-linecap:round;stroke-linejoin:round;stroke-width:3.5}
+.n{fill:none}
+.rose{transform-box:fill-box;transform-origin:50% 90%;animation:breathe 9s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(.96) rotate(-1.5deg)}38%,58%{transform:scale(1.05) rotate(1deg)}64%{transform:scale(1.02) rotate(.5deg)}}
+.s{fill:#b88a3a;transform-box:fill-box;transform-origin:center;animation:flick 6s ease-in-out infinite}
+@keyframes flick{0%,38%,100%{opacity:1;transform:scale(1)}44%{opacity:.2;transform:scale(.5)}48%{opacity:1;transform:scale(1.2)}54%{opacity:.35;transform:scale(.7)}62%{opacity:1;transform:scale(1)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="400" height="400" fill="#efe3c8"/>
+<rect width="400" height="400" fill="url(#v)"/>
+<!-- night: arched sky with the moon -->
+<path class="k" fill="#1f2f4a" d="M84 330V170C84 96 140 52 200 52S316 96 316 170V330Z"/>
+<path class="k" fill="#efe3c8" stroke-width="3" d="M272 78A44 44 0 1 0 298 152A36 36 0 1 1 272 78Z"/>
+<g><use href="#st" class="s" transform="translate(122 112) scale(1.5)"/><use href="#st" class="s" style="animation-delay:-2s" transform="translate(180 88) scale(1)"/><use href="#st" class="s" style="animation-delay:-3.7s" transform="translate(112 186) scale(1.15)"/><use href="#st" class="s" style="animation-delay:-4.8s" transform="translate(292 204) scale(.95)"/></g>
+<!-- stem & leaves -->
+<path class="k n" stroke-width="8" d="M200 286C196 316 206 340 198 372"/>
+<path class="n" stroke="#6e7a4a" stroke-width="3.5" stroke-linecap="round" d="M200 286C196 316 206 340 198 372"/>
+<path class="k" fill="#6e7a4a" d="M200 322C180 300 146 300 124 318C148 338 180 340 200 322Z"/>
+<path class="k n" stroke-width="2.5" d="M194 322C172 316 152 316 136 318"/>
+<path class="k" fill="#6e7a4a" d="M202 348C222 326 256 326 276 344C252 362 222 364 202 348Z"/>
+<path class="k n" stroke-width="2.5" d="M208 347C228 341 246 341 262 344"/>
+<!-- the rose -->
+<g class="rose">
+<path class="k" fill="#6b1f2a" d="M128 218C120 176 156 154 180 168C194 144 236 144 246 170C272 160 294 190 284 222C276 268 238 296 202 298C162 296 136 264 128 218Z"/>
+<path class="k" fill="#a8323a" d="M150 200C160 172 240 170 258 200C248 226 160 228 150 200Z"/>
+<path class="k n" stroke-width="3" d="M204 196C212 194 214 202 208 206C200 211 190 206 192 198C194 188 210 184 220 190C232 198 228 214 214 218C198 222 180 214 176 200C174 188 184 178 198 176"/>
+<path class="k" fill="#a8323a" d="M132 222C138 266 166 294 204 298C214 276 212 252 200 236C178 242 150 236 132 222Z"/>
+<path class="k" fill="#a8323a" d="M282 224C276 268 244 294 206 298C194 280 194 256 204 238C228 246 262 240 282 224Z"/>
+<path class="k n" stroke-width="2.5" opacity=".6" d="M150 246C156 264 168 278 184 286M264 246C258 264 246 278 228 286"/>
+<path fill="#d9a39a" opacity=".8" d="M166 192C176 182 196 178 214 180C196 184 180 190 170 200Z"/>
+</g>
+<rect width="400" height="400" filter="url(#gr)" opacity=".16"/>
+</svg>

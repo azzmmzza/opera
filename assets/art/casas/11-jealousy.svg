@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="pv" cx=".5" cy=".5" r=".72"><stop offset=".58" stop-color="#efe3c8"/><stop offset="1" stop-color="#e2d2ae"/></radialGradient>
+<filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 .16 0 0 0 0 .13 0 0 0 0 .11 1.3 0 0 0 -.62"/></filter>
+</defs>
+<style>
+.k{fill:none;stroke:#2a211c;stroke-linecap:round;stroke-linejoin:round}
+.o{stroke:#2a211c;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+
+.fa{transform-box:fill-box;transform-origin:50% 100%;animation:fa 7s ease-in-out infinite}
+@keyframes fa{0%,10%{transform:rotate(0) skewX(0)}30%{transform:rotate(-5deg) skewX(4deg)}34%{transform:rotate(3deg) skewX(-3deg)}50%,62%{transform:rotate(2deg) skewX(-2deg)}90%,100%{transform:rotate(0) skewX(0)}}
+.fb{transform-box:fill-box;transform-origin:50% 100%;animation:fb 7s ease-in-out infinite}
+@keyframes fb{0%,10%{transform:rotate(0) skewX(0)}30%{transform:rotate(5deg) skewX(-4deg)}34%{transform:rotate(-3deg) skewX(3deg)}50%,62%{transform:rotate(-2deg) skewX(2deg)}90%,100%{transform:rotate(0) skewX(0)}}
+.co{transform-box:fill-box;transform-origin:50% 100%;animation:co 7s ease-in-out infinite}
+@keyframes co{0%,24%,100%{transform:scale(1)}33%{transform:scale(1.22,1.3)}44%{transform:scale(1.05)}}
+
+@media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+</style>
+<rect width="400" height="400" fill="url(#pv)"/>
+<ellipse cx="200" cy="196" rx="126" ry="150" fill="#1f2f4a"/>
+<path class="k" d="M84 330C140 322 170 336 200 330S270 322 316 330" stroke-width="3"/>
+<g transform="translate(16 0)"><path class="o fb" d="M204 324C248 320 272 284 264 244C256 204 218 190 224 146C227 124 242 108 234 84C210 110 190 136 192 178C194 214 168 240 172 278C175 306 186 324 204 324Z" fill="#6b1f2a" style="stroke-width:4px"/></g>
+<path class="o fa" d="M198 324C150 320 126 282 136 236C146 192 186 176 180 132C177 110 164 90 174 64C196 96 216 124 214 170C212 210 238 236 234 276C231 306 218 324 198 324Z" fill="#a8323a" style="stroke-width:4px"/>
+<path class="k fa" d="M170 292C154 268 156 240 172 218M184 110C190 130 192 150 188 166" stroke-width="2.5"/>
+<path class="o co" d="M200 316C182 314 174 296 180 280C186 266 196 260 196 244C208 256 218 270 216 288C214 304 210 316 200 316Z" fill="#b88a3a" style="stroke-width:3px"/>
+<path d="M200 308C194 306 192 298 196 290C198 296 204 298 206 294C208 302 206 308 200 308Z" fill="#efe3c8" class="co"/>
+<rect width="400" height="400" filter="url(#gr)" opacity=".22"/>
+</svg>

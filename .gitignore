@@ -16,3 +16,8 @@ dvd_pass*
 # OS & Temp
 .DS_Store
 Thumbs.db
+
+# deploy output (./deploy.sh)
+public/
+public.prev/
+public.next/

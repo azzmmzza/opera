@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "tangofor-life-dev", "runtimeExecutable": "node", "runtimeArgs": ["server.js"], "env": { "SITE_ROOT": "dev", "PORT": "3851" }, "port": 3851 }
+  ]
+}

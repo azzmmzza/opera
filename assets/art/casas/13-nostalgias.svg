@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="v" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#efe3c8"/><stop offset="1" stop-color="#e2d2ae"/></radialGradient>
+<filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .16 0 0 0 0 .13 0 0 0 0 .11 0 0 0 .9 -.3"/></filter>
+</defs>
+<style>
+.k{fill:none;stroke:#2a211c;stroke-linecap:round;stroke-linejoin:round}
+.o{stroke:#2a211c;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.smoke{transform-box:fill-box;transform-origin:60% 100%;animation:sway 11s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:skewX(0)}30%{transform:skewX(-6deg)}38%,52%{transform:skewX(-8deg)}60%{transform:skewX(3deg)}78%{transform:skewX(-1.5deg)}}
+.ember{animation:ember 5.5s ease-in-out infinite}
+@keyframes ember{0%,100%{opacity:1}12%{opacity:.55}50%{opacity:.85}}
+@media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+</style>
+<rect width="400" height="400" fill="#efe3c8"/>
+<rect width="400" height="400" fill="url(#v)"/>
+<!-- night behind the bar -->
+<path d="M80 268C62 168 100 80 196 64C290 50 340 124 334 268Z" fill="#1f2f4a"/>
+<path class="k" stroke-width="3.5" d="M80 268C62 168 100 80 196 64C290 50 340 124 334 268"/>
+<!-- hanging lamp and its flat light -->
+<path d="M120 86L74 262H206Z" fill="#efe3c8" opacity=".13"/>
+<path class="k" stroke-width="3" d="M120 18V62"/>
+<path class="o" d="M94 88C96 62 144 62 146 88C134 84 106 84 94 88Z" fill="#b88a3a"/>
+<!-- counter -->
+<path class="o" d="M22 262H378V284H22Z" fill="#b88a3a" stroke-width="4"/>
+<path class="o" d="M30 284H370C364 300 366 314 358 326C300 318 250 336 200 330C150 336 100 318 42 326C34 314 36 300 30 284Z" fill="#6b1f2a" stroke-width="4"/>
+<path class="k" stroke-width="2.5" opacity=".5" d="M96 292C94 304 96 314 94 322M200 292V328M304 292C306 304 304 314 306 322"/>
+<!-- wine glass -->
+<path d="M122 128C118 196 136 228 164 230C192 228 210 196 206 128Z" fill="#efe3c8" opacity=".25"/>
+<path d="M125 174C128 210 142 228 164 230C186 228 200 210 203 174Z" fill="#a8323a"/>
+<ellipse cx="164" cy="174" rx="39" ry="6" fill="#6b1f2a"/>
+<path class="k" stroke-width="4" d="M122 128C118 196 136 228 164 230C192 228 210 196 206 128"/>
+<ellipse class="k" stroke-width="3" cx="164" cy="128" rx="42" ry="8"/>
+<path class="k" stroke-width="5" d="M164 230V262"/>
+<path class="o" d="M132 263C138 254 190 254 196 263Z" fill="#e2d2ae"/>
+<path fill="none" stroke="#efe3c8" stroke-width="4" stroke-linecap="round" opacity=".85" d="M134 142C132 170 136 194 146 210"/>
+<!-- ashtray and cigarette -->
+<path class="o" d="M230 250H306C304 258 298 262 268 262C238 262 232 258 230 250Z" fill="#4d6a8a"/>
+<ellipse class="k" stroke-width="3" cx="268" cy="250" rx="38" ry="5"/>
+<path fill="none" stroke="#2a211c" stroke-width="9" stroke-linecap="round" d="M254 248L292 238"/>
+<path fill="none" stroke="#efe3c8" stroke-width="4.5" stroke-linecap="round" d="M254 248L290 238.5"/>
+<circle class="ember" cx="294" cy="237.5" r="4" fill="#a8323a"/>
+<!-- smoke: two strands that lean together like a couple -->
+<g class="smoke" fill="none" stroke="#efe3c8" stroke-linecap="round">
+<path stroke-width="5" d="M295 232C284 206 308 192 292 164C278 140 250 136 260 108C266 92 284 88 276 70"/>
+<path stroke-width="3.5" opacity=".85" d="M298 232C310 206 276 196 286 168C294 146 302 128 280 110C266 98 250 94 256 78"/>
+</g>
+<rect width="400" height="400" filter="url(#gr)" opacity=".18"/>
+</svg>

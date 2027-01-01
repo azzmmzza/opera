@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="bg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#0c2347"/><stop offset="1" stop-color="#06101f"/></radialGradient>
+<radialGradient id="lamp" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#f1d98f" stop-opacity=".34"/><stop offset=".55" stop-color="#d9b45a" stop-opacity=".08"/><stop offset="1" stop-color="#d9b45a" stop-opacity="0"/></radialGradient>
+<linearGradient id="smk" gradientUnits="userSpaceOnUse" x1="0" y1="285" x2="0" y2="70"><stop offset="0" stop-color="#f3e6cc" stop-opacity=".75"/><stop offset=".7" stop-color="#f3e6cc" stop-opacity=".55"/><stop offset="1" stop-color="#f1d98f" stop-opacity=".4"/></linearGradient>
+<linearGradient id="wine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5a0a1a"/><stop offset=".45" stop-color="#b3122e"/><stop offset="1" stop-color="#5a0a1a"/></linearGradient>
+</defs>
+<style>
+.smoke{transform-box:view-box;transform-origin:290px 285px;animation:sway 11s ease-in-out infinite}
+.flow{stroke-dasharray:64 5 30 6;animation:flow 7s linear infinite}
+.mem{animation:mem 11s ease-in-out infinite}
+.glow{animation:glow 5s ease-in-out infinite}
+.ember{animation:ember 3.2s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:skewX(0deg)}40%{transform:skewX(-5deg)}55%{transform:skewX(-5deg)}80%{transform:skewX(3deg)}}
+@keyframes flow{to{stroke-dashoffset:-105}}
+@keyframes mem{0%,100%{opacity:.55}45%,60%{opacity:1}}
+@keyframes glow{0%,100%{opacity:1}50%{opacity:.75}}
+@keyframes ember{0%,100%{opacity:.7}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+</style>
+<rect width="400" height="400" fill="url(#bg)"/>
+<!-- lamp -->
+<path class="glow" d="M120 60 L40 300 H300 Z" fill="url(#lamp)"/>
+<path d="M120 0 V38" stroke="#d9b45a" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M102 60 Q120 34 138 60 Z" fill="#d9b45a"/>
+<ellipse cx="120" cy="60" rx="18" ry="3.5" fill="#f1d98f"/>
+<!-- counter -->
+<linearGradient id="ctr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a0a1a"/><stop offset="1" stop-color="#06101f"/></linearGradient>
+<rect y="290" width="400" height="110" fill="url(#ctr)"/>
+<rect y="290" width="400" height="12" fill="#b3122e" opacity=".35"/>
+<path d="M0 290 H400" stroke="#d9b45a" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M0 302 H400" stroke="#d9b45a" stroke-width="1" opacity=".5"/>
+<path d="M30 340 H370 M60 372 H340" stroke="#06101f" stroke-width="1.5" opacity=".35" stroke-linecap="round"/>
+<!-- reflection of glass -->
+<path d="M178 304 Q200 332 222 304" stroke="#f1d98f" stroke-width="1.5" fill="none" opacity=".25" stroke-linecap="round"/>
+<!-- glass -->
+<path d="M163 178 Q160 246 200 252 Q240 246 237 178" fill="#06101f" opacity=".35"/>
+<path d="M165 212 Q168 248 200 251 Q232 248 235 212 Z" fill="url(#wine)"/>
+<ellipse cx="200" cy="212" rx="35" ry="5" fill="#b3122e"/>
+<path d="M172 211 Q200 216 228 211" stroke="#f1d98f" stroke-width="1" fill="none" opacity=".5"/>
+<path d="M163 178 Q160 246 200 252 Q240 246 237 178" stroke="#d9b45a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<ellipse cx="200" cy="178" rx="37" ry="6" stroke="#f1d98f" stroke-width="1.5" fill="none"/>
+<path d="M200 252 V284" stroke="#d9b45a" stroke-width="3" stroke-linecap="round"/>
+<path d="M172 288 Q200 280 228 288" stroke="#d9b45a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M172 196 Q171 220 180 236" stroke="#f3e6cc" stroke-width="2" fill="none" opacity=".55" stroke-linecap="round"/>
+<!-- ashtray + cigarette -->
+<path d="M262 288 L268 278 H316 L322 288 Z" fill="#0c2347" stroke="#d9b45a" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M250 281 L292 274" stroke="#f3e6cc" stroke-width="4" stroke-linecap="round"/>
+<path d="M250 281 L260 279.3" stroke="#d9b45a" stroke-width="4" stroke-linecap="round"/>
+<circle class="ember" cx="293" cy="273.8" r="3" fill="#b3122e"/>
+<!-- smoke: two strands that lean together like a couple in an embrace -->
+<g class="smoke" fill="none" stroke="url(#smk)" stroke-linecap="round">
+<path class="flow" stroke-width="2" d="M293 271 C286 250 304 236 294 214 C284 192 262 186 268 160 C273 138 252 126 248 104 C245 90 238 84 232 80"/>
+<path class="flow" stroke-width="1.5" style="animation-delay:-3s" d="M293 271 C300 252 284 240 290 220 C296 198 318 188 306 162 C296 140 276 130 268 106 C264 94 266 86 262 80"/>
+<g class="mem">
+<path stroke-width="1.5" d="M232 80 C234 72 238 68 240 64 M262 80 C259 72 256 68 254 64"/>
+<circle cx="239" cy="57" r="6" stroke-width="1.3"/>
+<circle cx="255" cy="58" r="5.5" stroke-width="1.3"/>
+<path stroke-width="1.3" d="M240 84 C248 78 260 80 266 74 C272 68 276 72 278 78"/>
+<path stroke-width="1.2" d="M256 90 C246 86 236 90 228 84 C222 80 220 74 224 70"/>
+</g>
+</g>
+</svg>

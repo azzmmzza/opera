@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="bg" cx=".62" cy=".3" r=".85"><stop offset="0" stop-color="#1d4e89"/><stop offset=".45" stop-color="#0c2347"/><stop offset="1" stop-color="#06101f"/></radialGradient>
+<radialGradient id="mh"><stop offset=".5" stop-color="#f1d98f" stop-opacity=".22"/><stop offset="1" stop-color="#f1d98f" stop-opacity="0"/></radialGradient>
+<path id="b" d="M-16 2 Q-9 -9 0 1 Q9 -9 16 2" fill="none" stroke="#d9b45a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</defs>
+<style>
+.w{transform-box:fill-box;transform-origin:50% 100%;animation:flap 1.6s ease-in-out infinite}
+.flock{animation:drift 12s ease-in-out infinite}
+.lost{animation:search 12s ease-in-out infinite}
+.tw{animation:tw 5s ease-in-out infinite}
+@keyframes flap{0%,100%{transform:scaleY(1)}50%{transform:scaleY(-.5)}}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(18px,-10px)}}
+@keyframes search{0%,100%{transform:translate(0,0) rotate(0)}30%{transform:translate(-14px,6px) rotate(-14deg)}45%{transform:translate(-14px,6px) rotate(-14deg)}58%{transform:translate(22px,-16px) rotate(12deg)}75%{transform:translate(14px,-6px) rotate(4deg)}}
+@keyframes tw{0%,100%{opacity:.9}50%{opacity:.3}}
+@media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+</style>
+<rect width="400" height="400" fill="url(#bg)"/>
+<!-- stars -->
+<g fill="#f3e6cc">
+<circle cx="60" cy="80" r="1.3" opacity=".7"/><circle cx="110" cy="52" r="1" opacity=".5"/><circle cx="170" cy="96" r="1.4" class="tw"/>
+<circle cx="96" cy="150" r="1" opacity=".5"/><circle cx="40" cy="200" r="1.2" class="tw" style="animation-delay:-2s"/><circle cx="348" cy="200" r="1" opacity=".5"/>
+<circle cx="220" cy="40" r="1" opacity=".6"/><circle cx="368" cy="120" r="1.3" opacity=".6"/><circle cx="150" cy="210" r="1" opacity=".4"/>
+<circle cx="300" cy="250" r="1" class="tw" style="animation-delay:-3.5s"/><circle cx="66" cy="262" r="1" opacity=".4"/>
+</g>
+<path d="M128 122 L132 122 M130 120 V124" stroke="#f1d98f" stroke-width="1.2" stroke-linecap="round"/>
+<!-- moon -->
+<circle cx="268" cy="118" r="90" fill="url(#mh)"/>
+<mask id="cr"><rect width="400" height="400" fill="#fff"/><circle cx="290" cy="104" r="44" fill="#000"/></mask>
+<circle cx="268" cy="118" r="48" fill="#f3e6cc" mask="url(#cr)"/>
+
+<!-- the flock -->
+<g class="flock">
+<g transform="translate(150 96) scale(1.3)"><use href="#b" class="w"/></g>
+<g transform="translate(196 124) scale(1.1)"><use href="#b" class="w" style="animation-delay:-.4s"/></g>
+<g transform="translate(128 146) scale(1.15)"><use href="#b" class="w" style="animation-delay:-.9s"/></g>
+<g transform="translate(226 164) scale(.9)"><use href="#b" class="w" style="animation-delay:-1.2s"/></g>
+<g transform="translate(172 184) scale(.95)"><use href="#b" class="w" style="animation-delay:-.6s"/></g>
+</g>
+<!-- the lost one and its wandering trail -->
+<path d="M96 262 C70 250 78 222 104 228 C128 234 118 264 140 256 C156 250 150 222 164 206" fill="none" stroke="#f1d98f" stroke-width="1.2" stroke-dasharray="2 7" stroke-linecap="round" opacity=".55"/>
+<g transform="translate(92 268) scale(1.3)"><g class="lost"><use href="#b" class="w" style="animation-duration:2.3s"/></g></g>
+<g transform="translate(0 22)"><!-- rooftops -->
+<path d="M0 330 H40 V306 H62 L74 294 L86 306 H104 V318 H140 V296 H150 V286 H158 V296 H176 V322 H214 V300 H252 V314 H282 V290 L300 276 L318 290 V318 H350 V304 H378 V326 H400 V400 H0 Z" fill="#06101f"/>
+<path d="M0 330 H40 V306 H62 L74 294 L86 306 H104 V318 H140 V296 H150 V286 H158 V296 H176 V322 H214 V300 H252 V314 H282 V290 L300 276 L318 290 V318 H350 V304 H378 V326 H400" fill="none" stroke="#d9b45a" stroke-width="1.5" stroke-linejoin="round" opacity=".6"/>
+<g fill="#d9b45a"><rect x="52" y="318" width="6" height="8"/><rect x="148" y="306" width="6" height="8" opacity=".7"/><rect x="296" y="300" width="6" height="9"/><rect x="226" y="314" width="6" height="8" opacity=".5"/></g>
+<rect x="296" y="320" width="6" height="9" fill="#b3122e"/>
+</g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="bg" cx="42%" cy="38%" r="75%"><stop offset="0" stop-color="#1d4e89"/><stop offset=".4" stop-color="#0c2347"/><stop offset="1" stop-color="#06101f"/></radialGradient>
+<linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#f3e6cc" stop-opacity=".22"/><stop offset=".5" stop-color="#1d4e89" stop-opacity=".12"/><stop offset="1" stop-color="#f3e6cc" stop-opacity=".16"/></linearGradient>
+</defs>
+<style>
+.g:not([fill]){fill:none}
+.g{stroke:#d9b45a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.c{fill:none;stroke:#f3e6cc;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0;animation:crack 11s ease-in-out infinite}
+.c2{stroke-width:1.1;animation-name:crack2}
+@keyframes crack{0%,8%{stroke-dashoffset:1;opacity:1}44%{stroke-dashoffset:0;opacity:1}80%{stroke-dashoffset:0;opacity:1}92%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes crack2{0%,30%{stroke-dashoffset:1;opacity:1}46%{stroke-dashoffset:0;opacity:1}80%{stroke-dashoffset:0;opacity:1}92%,100%{stroke-dashoffset:0;opacity:0}}
+.sh{transform-box:fill-box;transform-origin:center;opacity:.8;animation:shard 11s ease-in-out infinite}
+@keyframes shard{0%,40%{opacity:.12;transform:translate(0,0) rotate(0)}47%{opacity:1;transform:translate(0,0) rotate(0)}78%{opacity:.8;transform:translate(var(--x),var(--y)) rotate(25deg)}92%,100%{opacity:.12;transform:translate(0,0) rotate(0)}}
+.ray{animation:ray 11s ease-in-out infinite}
+@keyframes ray{0%,40%{opacity:.25}48%{opacity:.8}80%{opacity:.5}95%,100%{opacity:.25}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="400" height="400" fill="url(#bg)"/>
+<!-- incoming light -->
+<g class="g" stroke="#f1d98f" stroke-width="1" opacity=".35"><path d="M20 40l150 110M40 20l150 110M8 70l140 102"/></g>
+<!-- refracted light -->
+<g class="ray" stroke-width="1.5" stroke-linecap="round" fill="none">
+<path d="M246 170l130-26" stroke="#b3122e"/><path d="M246 176l134-4" stroke="#d9b45a"/><path d="M246 182l128 20" stroke="#1d4e89"/>
+</g>
+<!-- glass -->
+<ellipse cx="200" cy="328" rx="56" ry="9" fill="#1d4e89" fill-opacity=".25" class="g" stroke="#f1d98f" stroke-width="1.6"/>
+<path d="M197 234v82c0 6-4 9-12 11h30c-8-2-12-5-12-11v-82z" fill="#f3e6cc" fill-opacity=".12" class="g" stroke="#f1d98f" stroke-width="1.6"/>
+<path d="M136 92c-2 80 24 140 64 142 40-2 66-62 64-142z" fill="url(#gl)"/>
+<path d="M146 172a54 8 0 0 0 108 0c-6 36-28 58-54 59-26-1-48-23-54-59z" fill="#5a0a1a"/>
+<path d="M150 190c10 26 28 40 50 41" class="g" stroke="#b3122e" stroke-width="2" opacity=".8"/>
+<ellipse cx="200" cy="172" rx="54" ry="8" class="g" fill="#b3122e" stroke="#f1d98f" stroke-width="1.2"/>
+<path class="g" stroke="#f1d98f" d="M136 92c-2 80 24 140 64 142 40-2 66-62 64-142"/>
+<ellipse cx="200" cy="92" rx="64" ry="11" class="g" stroke="#f1d98f"/>
+<path class="g" stroke="#f3e6cc" stroke-width="3" opacity=".55" d="M150 106c-1 34 4 62 14 84"/>
+<path class="g" stroke="#f3e6cc" stroke-width="1.5" opacity=".35" d="M250 110c0 20-2 36-6 50"/>
+<!-- crack -->
+<path class="c" pathLength="1" d="M242 96l-10 16 7 5-15 13 5 8-17 11 4 9-19 10-6 12-15 6"/>
+<path class="c c2" pathLength="1" d="M205 143l12 10-3 9 14 6M184 164l-6-14-12-4"/>
+<!-- shards -->
+<g transform="translate(286 84) rotate(-30)"><path class="sh" style="--x:22px;--y:-18px" d="M-10 0 4-3 10 1-6 3z" fill="#f1d98f"/></g>
+<g transform="translate(300 136) rotate(10)"><path class="sh" style="--x:30px;--y:6px" d="M-10 0 4-3 10 1-6 3z" fill="#f3e6cc"/></g>
+<g transform="translate(250 46) rotate(-70)"><path class="sh" style="--x:16px;--y:-26px" d="M-10 0 4-3 10 1-6 3z" fill="#f3e6cc"/></g>
+<g transform="translate(104 116) rotate(200)"><path class="sh" style="--x:-24px;--y:-14px" d="M-10 0 4-3 10 1-6 3z" fill="#d9b45a"/></g>
+<g transform="translate(110 200) rotate(130)"><path class="sh" style="--x:-18px;--y:20px" d="M-10 0 4-3 10 1-6 3z" fill="#f1d98f"/></g>
+<g transform="translate(290 226) rotate(20)"><path class="sh" style="--x:26px;--y:22px" d="M-10 0 4-3 10 1-6 3z" fill="#b3122e"/></g>
+<g transform="translate(170 44) rotate(250)"><path class="sh" style="--x:-8px;--y:-28px" d="M-10 0 4-3 10 1-6 3z" fill="#f1d98f"/></g>
+<g transform="translate(318 100) rotate(60)"><path class="sh" style="--x:20px;--y:-10px" d="M-10 0 4-3 10 1-6 3z" fill="#d9b45a"/></g>
+<g transform="translate(92 160) rotate(170)"><path class="sh" style="--x:-22px;--y:4px" d="M-10 0 4-3 10 1-6 3z" fill="#f3e6cc"/></g>
+</svg>

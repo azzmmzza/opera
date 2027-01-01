@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="v" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#efe3c8"/><stop offset="1" stop-color="#e2d2ae"/></radialGradient>
+<filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .16 0 0 0 0 .13 0 0 0 0 .11 0 0 0 .9 -.3"/></filter>
+<path id="w" d="M200 224L183 95A130 130 0 0 1 217 95Z"/>
+</defs>
+<style>
+.k{fill:none;stroke:#2a211c;stroke-linecap:round;stroke-linejoin:round}
+.o{stroke:#2a211c;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.rays{transform-box:fill-box;transform-origin:50% 50%;animation:burst 10s cubic-bezier(.2,.8,.3,1) infinite}
+@keyframes burst{0%,100%{transform:scale(1) rotate(0)}3%{transform:scale(.88) rotate(-2deg)}7%{transform:scale(1.1) rotate(3deg)}14%,60%{transform:scale(1) rotate(0)}}
+.rose{transform-box:fill-box;transform-origin:50% 50%;animation:beat 10s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}4%{transform:scale(.93)}8%{transform:scale(1.08)}14%{transform:scale(1)}}
+.pen{transform-box:fill-box;transform-origin:50% 0%;animation:swing 6s ease-in-out infinite}
+@keyframes swing{0%,100%{transform:rotate(0)}40%,55%{transform:rotate(1.6deg)}}
+.cf{animation:fall 8s ease-in infinite}
+@keyframes fall{0%{transform:translateY(0) rotate(0);opacity:1}80%{opacity:1}100%{transform:translateY(70px) rotate(40deg);opacity:0}}
+@media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+</style>
+<rect width="400" height="400" fill="#efe3c8"/>
+<rect width="400" height="400" fill="url(#v)"/>
+<!-- carnival night -->
+<circle class="o" cx="200" cy="224" r="140" fill="#1f2f4a" stroke-width="4"/>
+<g class="rays" fill="#b88a3a" opacity=".85">
+<use href="#w"/><use href="#w" transform="rotate(30 200 224)"/><use href="#w" transform="rotate(60 200 224)"/><use href="#w" transform="rotate(90 200 224)"/><use href="#w" transform="rotate(120 200 224)"/><use href="#w" transform="rotate(150 200 224)"/><use href="#w" transform="rotate(180 200 224)"/><use href="#w" transform="rotate(210 200 224)"/><use href="#w" transform="rotate(240 200 224)"/><use href="#w" transform="rotate(270 200 224)"/><use href="#w" transform="rotate(300 200 224)"/><use href="#w" transform="rotate(330 200 224)"/>
+</g>
+<!-- confetti -->
+<g class="o" stroke-width="2">
+<rect class="cf" x="112" y="136" width="8" height="12" fill="#a8323a"/>
+<rect class="cf" x="286" y="128" width="8" height="12" fill="#d9a39a" style="animation-delay:-2s"/>
+<rect class="cf" x="300" y="226" width="7" height="11" fill="#efe3c8" style="animation-delay:-4.5s"/>
+<rect class="cf" x="96" y="240" width="8" height="11" fill="#d9a39a" style="animation-delay:-6s"/>
+<rect class="cf" x="250" y="300" width="7" height="10" fill="#a8323a" style="animation-delay:-3.2s"/>
+</g>
+<!-- the rose -->
+<g class="rose">
+<circle class="o" cx="200" cy="218" r="70" fill="#d9a39a"/>
+<path fill="none" stroke="#2a211c" stroke-width="9" stroke-linecap="round" d="M200 270C194 290 198 306 206 324"/>
+<path fill="none" stroke="#6e7a4a" stroke-width="4" stroke-linecap="round" d="M200 270C194 290 198 306 206 324"/>
+<path class="o" d="M198 276C172 272 148 286 142 302C164 306 186 298 198 276Z" fill="#6e7a4a"/>
+<path class="o" d="M204 284C230 280 254 294 260 310C238 314 216 306 204 284Z" fill="#6e7a4a"/>
+<path class="o" d="M152 214C148 174 178 154 200 160C222 154 252 174 248 214C240 246 222 266 200 268C178 266 160 246 152 214Z" fill="#6b1f2a" stroke-width="4"/>
+<path class="o" d="M164 210C162 184 182 168 202 170C222 168 240 186 236 210C222 200 212 200 200 208C188 200 176 200 164 210Z" fill="#a8323a"/>
+<path d="M182 206C180 186 200 176 214 184C224 192 222 204 210 208Z" fill="#6b1f2a"/>
+<path class="k" stroke-width="3.5" d="M186 202C184 188 198 178 210 184C222 190 218 204 206 204C196 206 192 196 200 192"/>
+<path class="o" d="M150 210C148 252 178 276 200 276C222 276 252 252 250 210C236 228 220 230 200 220C180 230 164 228 150 210Z" fill="#a8323a" stroke-width="4"/>
+<path class="k" stroke-width="2.5" d="M200 220C200 244 194 260 184 268M200 220C202 244 208 260 218 268"/>
+</g>
+<!-- bunting -->
+<g class="pen">
+<path class="k" stroke-width="3" d="M20 40Q200 100 380 40"/>
+<g class="o" stroke-width="2.5">
+<path d="M99 62.5H121L110 88Z" fill="#a8323a"/>
+<path d="M129 66.7H151L140 92Z" fill="#b88a3a"/>
+<path d="M159 69.2H181L170 95Z" fill="#4d6a8a"/>
+<path d="M189 70H211L200 96Z" fill="#efe3c8"/>
+<path d="M219 69.2H241L230 95Z" fill="#a8323a"/>
+<path d="M249 66.7H271L260 92Z" fill="#b88a3a"/>
+<path d="M279 62.5H301L290 88Z" fill="#4d6a8a"/>
+</g>
+</g>
+<rect width="400" height="400" filter="url(#gr)" opacity=".18"/>
+</svg>

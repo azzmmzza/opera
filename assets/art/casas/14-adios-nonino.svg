@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="v" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#efe3c8"/><stop offset="1" stop-color="#e2d2ae"/></radialGradient>
+<filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .16 0 0 0 0 .13 0 0 0 0 .11 0 0 0 .9 -.3"/></filter>
+</defs>
+<style>
+.k{fill:none;stroke:#2a211c;stroke-linecap:round;stroke-linejoin:round}
+.o{stroke:#2a211c;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.fl{transform-box:fill-box;transform-origin:50% 100%;animation:gutter 10s ease-in-out infinite}
+@keyframes gutter{0%,100%{transform:scale(1,1) skewX(0)}8%{transform:scale(.96,1.06) skewX(3deg)}16%{transform:scale(1.02,.96) skewX(-3deg)}24%{transform:scale(.98,1.03) skewX(1deg)}40%{transform:scale(1,1)}50%{transform:scale(.7,.5) skewX(-10deg)}56%{transform:scale(.35,.18) skewX(8deg)}62%{transform:scale(.3,.12)}70%{transform:scale(1.08,1.15)}78%{transform:scale(1,1)}}
+.halo{transform-box:fill-box;transform-origin:50% 50%;animation:halo 10s ease-in-out infinite}
+@keyframes halo{0%,40%,100%{transform:scale(1);opacity:1}58%,62%{transform:scale(.5);opacity:.3}72%{transform:scale(1.08);opacity:1}}
+.sp{animation:rise 10s ease-out infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:1}70%{opacity:.5}100%{transform:translateY(-64px);opacity:0}}
+.wisp{stroke-dasharray:70 400;stroke-dashoffset:70;opacity:0;animation:wisp 10s ease-out infinite}
+@keyframes wisp{0%,52%{stroke-dashoffset:70;opacity:0}58%{opacity:.8}76%,100%{stroke-dashoffset:-70;opacity:0}}
+@media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+</style>
+<rect width="400" height="400" fill="#efe3c8"/>
+<rect width="400" height="400" fill="url(#v)"/>
+<!-- chapel-window night -->
+<path d="M110 322V178C110 110 152 70 200 54C248 70 290 110 290 178V322Z" fill="#1f2f4a"/>
+<path class="k" stroke-width="4" d="M110 322V178C110 110 152 70 200 54C248 70 290 110 290 178V322"/>
+<!-- flat halo -->
+<g class="halo">
+<circle cx="200" cy="146" r="66" fill="#b88a3a" opacity=".42"/>
+<circle cx="200" cy="146" r="40" fill="#b88a3a" opacity=".5"/>
+</g>
+<!-- rising sparks -->
+<g fill="#efe3c8">
+<circle class="sp" cx="194" cy="118" r="2.6"/>
+<circle class="sp" cx="214" cy="128" r="2" style="animation-delay:-2.5s"/>
+<circle class="sp" cx="182" cy="136" r="2.2" style="animation-delay:-5s"/>
+<circle class="sp" cx="208" cy="104" r="1.8" style="animation-delay:-7.5s"/>
+<circle class="sp" cx="226" cy="112" r="2.2" style="animation-delay:-3.7s"/>
+</g>
+<path class="wisp" fill="none" stroke="#efe3c8" stroke-width="3" stroke-linecap="round" d="M200 160C192 142 210 132 200 114C194 102 204 94 200 84"/>
+<!-- candle -->
+<path class="o" d="M172 186C172 176 186 172 200 174C214 172 228 176 228 186V300H172Z" fill="#efe3c8" stroke-width="4"/>
+<path d="M214 188C220 186 226 186 226 190V298H214Z" fill="#d9a39a" opacity=".8"/>
+<path class="o" d="M214 180C218 196 224 204 220 216C216 222 210 214 212 200Z" fill="#efe3c8" stroke-width="3"/>
+<path class="k" stroke-width="2.5" d="M180 184C188 180 196 180 204 182"/>
+<path class="k" stroke-width="3" d="M200 176V160"/>
+<!-- flame -->
+<g class="fl">
+<path class="o" d="M200 92C214 118 224 136 220 152C217 164 209 170 200 170C191 170 183 164 180 152C176 136 186 118 200 92Z" fill="#b88a3a"/>
+<path d="M200 124C207 136 211 146 209 154C207 162 203 164 200 164C197 164 193 162 191 154C189 146 193 136 200 124Z" fill="#efe3c8"/>
+<path d="M194 162C196 167 204 167 206 162C204 158 196 158 194 162Z" fill="#a8323a"/>
+</g>
+<!-- brass holder -->
+<path class="k" stroke-width="3.5" d="M60 322H340"/>
+<path class="k" stroke-width="6" d="M272 306C304 298 310 326 278 322"/>
+<ellipse class="o" cx="200" cy="306" rx="78" ry="15" fill="#b88a3a" stroke-width="4"/>
+<path class="o" d="M164 300C164 288 236 288 236 300C236 306 164 306 164 300Z" fill="#b88a3a"/>
+<path class="k" stroke-width="2.5" opacity=".6" d="M140 312C170 318 230 318 260 312"/>
+<rect width="400" height="400" filter="url(#gr)" opacity=".18"/>
+</svg>

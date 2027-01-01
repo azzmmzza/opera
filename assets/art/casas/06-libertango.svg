@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="v" cx="50%" cy="50%" r="71%"><stop offset=".55" stop-color="#efe3c8"/><stop offset="1" stop-color="#e2d2ae"/></radialGradient>
+<filter id="gr" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .16 0 0 0 0 .13 0 0 0 0 .11 0 0 0 .9 -.3"/></filter>
+<g id="L" fill="none" stroke-linecap="round"><rect x="-24" y="-15" width="48" height="30" rx="15" stroke="#2a211c" stroke-width="12"/><rect x="-24" y="-15" width="48" height="30" rx="15" stroke="#b88a3a" stroke-width="5"/></g>
+<rect id="E" x="-20" y="-5" width="40" height="10" rx="5" fill="#b88a3a" stroke="#2a211c" stroke-width="3.5"/>
+</defs>
+<style>
+.k{stroke:#2a211c;stroke-linecap:round;stroke-linejoin:round;stroke-width:3.5}
+.n{fill:none}
+.cl{animation:L 4.8s ease-out infinite}.cr{animation:R 4.8s ease-out infinite}
+@keyframes L{0%,37.5%,75%{transform:translate(-12px,0)}6%,43.5%,81%{transform:translate(0,0)}100%{transform:translate(-3px,0)}}
+@keyframes R{0%,37.5%,75%{transform:translate(12px,0)}6%,43.5%,81%{transform:translate(0,0)}100%{transform:translate(3px,0)}}
+.sp{transform-box:fill-box;transform-origin:center;animation:S 4.8s ease-out infinite}
+@keyframes S{0%,37.5%,75%{transform:scale(1.2) rotate(8deg)}8%,45.5%,83%,100%{transform:scale(.88) rotate(0)}}
+.m{transform-box:fill-box;transform-origin:center;animation:M 4.8s ease-out infinite}
+@keyframes M{0%{transform:scale(1.4);opacity:1}10%,100%{transform:scale(1);opacity:.5}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="400" height="400" fill="#efe3c8"/>
+<rect width="400" height="400" fill="url(#v)"/>
+<!-- night -->
+<circle cx="200" cy="190" r="126" fill="#1f2f4a"/>
+<!-- the chain, breaking -->
+<g transform="rotate(-18 200 200) translate(200 200) scale(1.2) translate(-200 -200)">
+<g class="cl">
+<use href="#L" x="54" y="200"/><use href="#E" x="86" y="200"/><use href="#L" x="118" y="200"/><use href="#E" x="150" y="200"/>
+<path fill="none" stroke="#2a211c" stroke-width="12" stroke-linecap="round" d="M160 185H168A15 15 0 0 1 168 215H160"/>
+<path fill="none" stroke="#b88a3a" stroke-width="5" stroke-linecap="round" d="M160 185H168A15 15 0 0 1 168 215H160"/>
+</g>
+<g class="cr">
+<path fill="none" stroke="#2a211c" stroke-width="12" stroke-linecap="round" d="M240 185H232A15 15 0 0 0 232 215H240"/>
+<path fill="none" stroke="#b88a3a" stroke-width="5" stroke-linecap="round" d="M240 185H232A15 15 0 0 0 232 215H240"/>
+<use href="#E" x="250" y="200"/><use href="#L" x="282" y="200"/><use href="#E" x="314" y="200"/><use href="#L" x="346" y="200"/>
+</g>
+<!-- the spark -->
+<path class="sp k" fill="#a8323a" d="M200 160 206 186 228 172 214 194 240 200 214 206 228 228 206 214 200 240 194 214 172 228 186 206 160 200 186 194 172 172 194 186Z"/>
+<path class="n" stroke="#b88a3a" stroke-width="3.5" stroke-linecap="round" d="M200 146V136M222 154 230 146M178 246 170 254M200 254V264"/>
+</g>
+<!-- 3-3-2 -->
+<g class="k" stroke-width="3">
+<path class="m" fill="#a8323a" d="M112 318 122 328 112 338 102 328Z"/>
+<circle fill="#b88a3a" cx="140" cy="328" r="4"/><circle fill="#b88a3a" cx="164" cy="328" r="4"/>
+<path class="m" style="animation-delay:-3s" fill="#a8323a" d="M192 318 202 328 192 338 182 328Z"/>
+<circle fill="#b88a3a" cx="220" cy="328" r="4"/><circle fill="#b88a3a" cx="244" cy="328" r="4"/>
+<path class="m" style="animation-delay:-1.2s" fill="#a8323a" d="M272 318 282 328 272 338 262 328Z"/>
+<circle fill="#b88a3a" cx="300" cy="328" r="4"/>
+</g>
+<rect width="400" height="400" filter="url(#gr)" opacity=".16"/>
+</svg>

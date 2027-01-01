@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="v" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#efe3c8"/><stop offset="1" stop-color="#e2d2ae"/></radialGradient>
+<filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .16 0 0 0 0 .13 0 0 0 0 .11 0 0 0 .9 -.3"/></filter>
+<clipPath id="win"><path d="M104 300V140C104 88 148 62 200 62C252 62 296 88 296 140V300Z"/></clipPath>
+</defs>
+<style>
+.k{fill:none;stroke:#2a211c;stroke-linecap:round;stroke-linejoin:round}
+.o{stroke:#2a211c;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.rain{stroke-dasharray:26 22 10 34;animation:fall 4s linear infinite}
+.r2{animation-duration:5.5s}
+@keyframes fall{to{stroke-dashoffset:-92}}
+.d{animation:slide 9s ease-in infinite}
+@keyframes slide{0%,50%{transform:translateY(0);opacity:1}58%{transform:translateY(5px)}66%{transform:translateY(8px)}86%{transform:translateY(120px);opacity:1}88%{transform:translateY(120px);opacity:0}96%{transform:translateY(0);opacity:0}100%{opacity:1}}
+.cur{transform-box:fill-box;transform-origin:50% 0%;animation:cur 12s ease-in-out infinite}
+@keyframes cur{0%,100%{transform:skewX(0)}40%,55%{transform:skewX(-2.5deg)}}
+@media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+</style>
+<rect width="400" height="400" fill="#efe3c8"/>
+<rect width="400" height="400" fill="url(#v)"/>
+<!-- window frame -->
+<path class="o" d="M90 306V140C90 80 140 48 200 48C260 48 310 80 310 140V306Z" fill="#b88a3a" stroke-width="4"/>
+<!-- outside: a grey afternoon -->
+<g clip-path="url(#win)">
+<rect x="100" y="60" width="200" height="245" fill="#4d6a8a"/>
+<path d="M100 238H128V208H148L160 194L172 208H188V228H220V198H244V216H260V188H280V230H300V262H100Z" fill="#1f2f4a"/>
+<g fill="#b88a3a" opacity=".8"><rect x="226" y="210" width="8" height="10"/><rect x="266" y="200" width="7" height="9"/><rect x="134" y="220" width="7" height="9"/></g>
+<rect x="100" y="262" width="200" height="40" fill="#efe3c8" opacity=".22"/>
+<path fill="none" stroke="#b88a3a" stroke-width="4" stroke-dasharray="6 6" opacity=".8" d="M252 268V298"/>
+<path class="k" stroke-width="4" d="M252 262V212"/>
+<path class="o" d="M241 196H263L258 212H246Z" fill="#b88a3a" stroke-width="3"/>
+<path d="M146 298C146 280 149 268 152 264C155 268 158 280 158 298Z" fill="#2a211c"/>
+<path class="o" d="M124 266C128 240 176 240 180 266C172 260 162 260 152 266C142 260 132 260 124 266Z" fill="#a8323a" stroke-width="3"/>
+<g fill="none" stroke="#efe3c8" stroke-linecap="round" opacity=".6">
+<path class="rain" stroke-width="2.5" d="M124 56L112 306"/>
+<path class="rain r2" stroke-width="2" d="M156 56L144 306" style="animation-delay:-1.2s"/>
+<path class="rain" stroke-width="2.5" d="M186 56L174 306" style="animation-delay:-2.1s"/>
+<path class="rain r2" stroke-width="2" d="M218 56L206 306" style="animation-delay:-.6s"/>
+<path class="rain" stroke-width="2.5" d="M248 56L236 306" style="animation-delay:-3s"/>
+<path class="rain r2" stroke-width="2" d="M280 56L268 306" style="animation-delay:-2.6s"/>
+<path class="rain" stroke-width="2" d="M304 56L292 306" style="animation-delay:-1.6s"/>
+</g>
+<ellipse class="d" cx="230" cy="112" rx="4" ry="5.5" fill="#efe3c8" stroke="#2a211c" stroke-width="2"/>
+</g>
+<!-- glazing bars -->
+<path class="k" stroke-width="10" d="M200 62V300M104 176H296"/>
+<path fill="none" stroke="#b88a3a" stroke-width="4" d="M200 64V298M106 176H294"/>
+<path class="k" stroke-width="4" d="M104 300V140C104 88 148 62 200 62C252 62 296 88 296 140V300"/>
+<!-- sill -->
+<path class="o" d="M76 300H324L332 320H68Z" fill="#b88a3a" stroke-width="4"/>
+<!-- a cup on the sill -->
+<ellipse class="o" cx="268" cy="300" rx="26" ry="4.5" fill="#efe3c8" stroke-width="3"/>
+<path class="k" stroke-width="3.5" d="M286 282C298 282 298 294 284 294"/>
+<path class="o" d="M250 278H286C286 292 280 298 268 298C256 298 250 292 250 278Z" fill="#d9a39a" stroke-width="3"/>
+<!-- curtain -->
+<g class="cur">
+<path class="o" d="M38 34H150C140 92 108 130 112 192C116 242 96 282 72 344H38Z" fill="#6b1f2a" stroke-width="4"/>
+<path class="k" stroke-width="3" opacity=".7" d="M66 40C72 120 58 220 60 336M100 40C98 100 82 160 88 240"/>
+</g>
+<rect width="400" height="400" filter="url(#gr)" opacity=".18"/>
+</svg>

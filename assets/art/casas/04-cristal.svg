@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="v" cx="50%" cy="50%" r="71%"><stop offset=".55" stop-color="#efe3c8"/><stop offset="1" stop-color="#e2d2ae"/></radialGradient>
+<filter id="gr" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .16 0 0 0 0 .13 0 0 0 0 .11 0 0 0 .9 -.3"/></filter>
+<path id="sd" d="M-11 0 3-5 11 1-5 5Z"/>
+</defs>
+<style>
+.k{stroke:#2a211c;stroke-linecap:round;stroke-linejoin:round;stroke-width:3.5}
+.n{fill:none}
+.c{stroke-dasharray:1;stroke-dashoffset:0;animation:crack 11s ease-in-out infinite}
+.c2{animation-name:crack2}
+@keyframes crack{0%,8%{stroke-dashoffset:1;opacity:1}40%{stroke-dashoffset:0;opacity:1}82%{stroke-dashoffset:0;opacity:1}94%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes crack2{0%,30%{stroke-dashoffset:1;opacity:1}44%{stroke-dashoffset:0;opacity:1}82%{stroke-dashoffset:0;opacity:1}94%,100%{stroke-dashoffset:0;opacity:0}}
+.sh{transform-box:fill-box;transform-origin:center;animation:shard 11s ease-in-out infinite}
+@keyframes shard{0%,40%{opacity:0;transform:translate(0,0) rotate(0)}44%{opacity:1;transform:translate(0,0) rotate(0)}76%{opacity:1;transform:translate(var(--x),var(--y)) rotate(35deg)}90%,100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(40deg)}}
+.ray{animation:ray 11s ease-in-out infinite}
+@keyframes ray{0%,40%{opacity:.9}43%{opacity:.25}48%{opacity:1}80%{opacity:.6}96%,100%{opacity:.9}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="400" height="400" fill="#efe3c8"/>
+<rect width="400" height="400" fill="url(#v)"/>
+<circle cx="200" cy="176" r="128" fill="#1f2f4a"/>
+<!-- light in -->
+<path fill="#efe3c8" opacity=".35" d="M92 70 108 58 170 124 156 136Z"/>
+<!-- light out, split in three -->
+<g class="ray k" stroke-width="2.5">
+<path fill="#a8323a" d="M252 158 350 130 354 146 252 168Z"/>
+<path fill="#b88a3a" d="M252 172 360 166 360 182 252 182Z"/>
+<path fill="#d9a39a" d="M250 186 354 200 350 216 248 196Z"/>
+</g>
+<!-- table -->
+<path class="k" fill="#b88a3a" d="M56 330C140 322 260 322 344 330L334 356C250 350 150 350 66 356Z"/>
+<!-- the glass -->
+<ellipse class="k" fill="#4d6a8a" cx="200" cy="326" rx="54" ry="10"/>
+<path class="k" fill="#efe3c8" fill-opacity=".55" d="M196 232V312C196 318 190 321 180 324H220C210 321 204 318 204 312V232Z"/>
+<path fill="#efe3c8" opacity=".3" d="M136 96C134 176 160 232 200 234C240 232 266 176 264 96Z"/>
+<path class="k" fill="#6b1f2a" d="M146 170A54 9 0 0 0 254 170C248 208 228 231 200 232C172 231 152 208 146 170Z"/>
+<ellipse class="k" fill="#a8323a" stroke-width="2.5" cx="200" cy="170" rx="54" ry="9"/>
+<path class="k n" d="M136 96C134 176 160 232 200 234C240 232 266 176 264 96"/>
+<ellipse class="k n" cx="200" cy="96" rx="64" ry="11"/>
+<path class="n" stroke="#efe3c8" stroke-width="5" stroke-linecap="round" opacity=".8" d="M152 112C151 140 154 160 160 176"/>
+<!-- the crack -->
+<path class="c k n" stroke-width="3" pathLength="1" d="M244 100 232 116 240 122 224 134 230 142 212 154 216 164 196 174 190 186 174 192"/>
+<path class="c c2 k n" stroke-width="2.5" pathLength="1" d="M212 154 226 162 222 172 236 178M190 186 182 172 168 168"/>
+<!-- shards -->
+<g class="k" stroke-width="2.5" fill="#efe3c8">
+<g transform="translate(270 92) rotate(-30)"><use href="#sd" class="sh" style="--x:26px;--y:-22px"/></g>
+<g transform="translate(282 136) rotate(10)"><use href="#sd" class="sh" style="--x:34px;--y:4px"/></g>
+<g transform="translate(244 64) rotate(-70)"><use href="#sd" class="sh" style="--x:14px;--y:-30px"/></g>
+<g transform="translate(124 120) rotate(200)"><use href="#sd" class="sh" style="--x:-28px;--y:-12px"/></g>
+<g transform="translate(130 196) rotate(130)"><use href="#sd" class="sh" style="--x:-24px;--y:22px"/></g>
+<g transform="translate(176 62) rotate(250)"><use href="#sd" class="sh" style="--x:-8px;--y:-28px"/></g>
+</g>
+<rect width="400" height="400" filter="url(#gr)" opacity=".16"/>
+</svg>

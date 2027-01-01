@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="bg" cx=".5" cy=".35" r=".8"><stop offset="0" stop-color="#0c2347"/><stop offset="1" stop-color="#06101f"/></radialGradient>
+<radialGradient id="pool" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f1d98f" stop-opacity=".16"/><stop offset="1" stop-color="#f1d98f" stop-opacity="0"/></radialGradient>
+<linearGradient id="cup" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3e6cc" stop-opacity=".7"/><stop offset=".35" stop-color="#f3e6cc"/><stop offset="1" stop-color="#f3e6cc" stop-opacity=".6"/></linearGradient>
+<linearGradient id="stm" gradientUnits="userSpaceOnUse" x1="0" y1="205" x2="0" y2="60"><stop offset="0" stop-color="#f3e6cc" stop-opacity=".95"/><stop offset=".6" stop-color="#f3e6cc" stop-opacity=".5"/><stop offset="1" stop-color="#f3e6cc" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+.st{stroke-dasharray:90 12;animation:flow 6s linear infinite}
+.steam{transform-box:view-box;transform-origin:200px 205px;animation:fade 12s ease-in-out infinite}
+.ring{animation:ring 12s ease-in-out infinite}
+@keyframes flow{to{stroke-dashoffset:-102}}
+@keyframes fade{0%,100%{opacity:1;transform:skewX(0)}30%{transform:skewX(-6deg)}55%{opacity:.9;transform:skewX(4deg)}72%{opacity:.15;transform:skewX(0)}82%{opacity:.15}}
+@keyframes ring{0%,100%{opacity:.35}60%{opacity:.6}}
+@media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+</style>
+<rect width="400" height="400" fill="url(#bg)"/>
+<!-- table -->
+<path d="M-10 214 Q200 170 410 214 V410 H-10 Z" fill="#0c2347"/>
+<path d="M-10 214 Q200 170 410 214" fill="none" stroke="#d9b45a" stroke-width="2" stroke-linecap="round"/>
+<path d="M-10 224 Q200 182 410 224" fill="none" stroke="#d9b45a" stroke-width="1" opacity=".4"/>
+<ellipse cx="200" cy="290" rx="190" ry="80" fill="url(#pool)"/>
+<!-- the other cup's ring, left behind -->
+<g transform="translate(-16 -12)"><g class="ring" fill="none" stroke="#d9b45a" stroke-linecap="round">
+<path d="M282 340 A34 9 0 1 1 350 342" stroke-width="2"/>
+<path d="M286 346 A30 7 0 0 0 340 348" stroke-width="1" opacity=".6"/>
+</g></g>
+<!-- saucer -->
+<ellipse cx="196" cy="300" rx="100" ry="25" fill="#06101f" opacity=".5"/>
+<ellipse cx="196" cy="294" rx="98" ry="24" fill="#f3e6cc"/>
+<ellipse cx="196" cy="290" rx="92" ry="20" fill="#f3e6cc" stroke="#d9b45a" stroke-width="1.5"/>
+<ellipse cx="196" cy="290" rx="52" ry="11" fill="#06101f" opacity=".12"/>
+<path d="M98 294 Q196 330 294 294" fill="none" stroke="#d9b45a" stroke-width="2" stroke-linecap="round"/>
+<!-- cup -->
+<path d="M252 232 C288 226 290 268 246 268" fill="none" stroke="#f3e6cc" stroke-width="9" stroke-linecap="round"/>
+<path d="M252 232 C288 226 290 268 246 268" fill="none" stroke="#d9b45a" stroke-width="1.5" stroke-linecap="round" opacity=".7"/>
+<path d="M140 212 C142 254 156 284 196 287 C236 284 250 254 252 212 Z" fill="url(#cup)"/>
+<ellipse cx="196" cy="212" rx="56" ry="13" fill="#f3e6cc"/>
+<ellipse cx="196" cy="213" rx="50" ry="10" fill="#5a0a1a"/>
+<ellipse cx="196" cy="215" rx="46" ry="8" fill="#06101f" opacity=".55"/>
+<path d="M170 212 Q190 209 214 213" fill="none" stroke="#d9b45a" stroke-width="1" opacity=".5"/>
+<ellipse cx="196" cy="212" rx="56" ry="13" fill="none" stroke="#d9b45a" stroke-width="2"/>
+<path d="M142 230 Q196 254 250 230" fill="none" stroke="#d9b45a" stroke-width="1.5" stroke-linecap="round"/>
+<!-- lipstick trace on the rim -->
+<path d="M151 221 Q157 224 165 224.5" stroke="#b3122e" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+<!-- spoon -->
+<path d="M120 306 L182 288" stroke="#d9b45a" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="102" cy="311" rx="15" ry="7" transform="rotate(-16 102 311)" fill="#d9b45a"/>
+<ellipse cx="100" cy="310" rx="9" ry="3.5" transform="rotate(-16 100 310)" fill="#f1d98f"/>
+<!-- steam -->
+<g class="steam" fill="none" stroke="url(#stm)" stroke-linecap="round">
+<path class="st" stroke-width="3" d="M182 204 C170 184 194 172 184 150 C174 128 196 116 188 92 C184 80 190 70 188 62"/>
+<path class="st" stroke-width="2.5" style="animation-delay:-2s" d="M206 206 C218 186 196 174 208 152 C220 130 200 118 212 96 C218 84 212 74 216 64"/>
+<path class="st" stroke-width="2" style="animation-delay:-4s" d="M228 204 C236 190 224 180 232 164 C240 148 228 138 236 120"/>
+</g>
+</svg>

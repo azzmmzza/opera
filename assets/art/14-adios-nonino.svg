@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="bg" cx=".5" cy=".4" r=".75"><stop offset="0" stop-color="#0c2347"/><stop offset="1" stop-color="#06101f"/></radialGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#f1d98f" stop-opacity=".45"/><stop offset=".35" stop-color="#d9b45a" stop-opacity=".14"/><stop offset="1" stop-color="#d9b45a" stop-opacity="0"/></radialGradient>
+<linearGradient id="wax" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3e6cc" stop-opacity=".75"/><stop offset=".4" stop-color="#f3e6cc"/><stop offset="1" stop-color="#f3e6cc" stop-opacity=".55"/></linearGradient>
+</defs>
+<style>
+.fl{transform-box:fill-box;transform-origin:50% 100%;animation:gutter 10s ease-in-out infinite}
+.halo{transform-box:fill-box;transform-origin:center;animation:halo 10s ease-in-out infinite}
+.sp{transform-box:fill-box;transform-origin:center;animation:rise 10s ease-out infinite}
+.wisp{opacity:0;stroke-dasharray:70 400;stroke-dashoffset:70;animation:wisp 10s ease-out infinite}
+@keyframes gutter{
+0%,100%{transform:scale(1,1) skewX(0)}
+8%{transform:scale(.96,1.06) skewX(2deg)}
+16%{transform:scale(1.02,.96) skewX(-2deg)}
+24%{transform:scale(.98,1.04) skewX(1deg)}
+40%{transform:scale(1,1)}
+50%{transform:scale(.7,.5) skewX(-10deg)}
+56%{transform:scale(.35,.18) skewX(8deg);opacity:.6}
+62%{transform:scale(.3,.12);opacity:.5}
+70%{transform:scale(1.08,1.15);opacity:1}
+78%{transform:scale(1,1)}}
+@keyframes halo{0%,40%,100%{transform:scale(1);opacity:1}58%,62%{transform:scale(.45);opacity:.25}72%{transform:scale(1.1);opacity:1}}
+@keyframes rise{0%{transform:translateY(0);opacity:0}12%{opacity:1}70%{opacity:.6}100%{transform:translateY(-150px);opacity:0}}
+@keyframes wisp{0%,52%{stroke-dashoffset:70;opacity:0}58%{opacity:.7}75%{stroke-dashoffset:-70;opacity:0}100%{stroke-dashoffset:-70;opacity:0}}
+@media (prefers-reduced-motion: reduce){ *{animation:none!important} }
+</style>
+<rect width="400" height="400" fill="url(#bg)"/>
+<!-- stars -->
+<g fill="#f3e6cc">
+<circle cx="70" cy="90" r="1.2" opacity=".6"/><circle cx="330" cy="70" r="1.4" opacity=".7"/><circle cx="300" cy="150" r="1" opacity=".5"/>
+<circle cx="110" cy="170" r="1" opacity=".4"/><circle cx="250" cy="48" r="1" opacity=".5"/><circle cx="150" cy="40" r="1.2" opacity=".5"/>
+<circle cx="345" cy="230" r="1" opacity=".4"/><circle cx="52" cy="240" r="1.2" opacity=".45"/>
+</g>
+<circle class="halo" cx="200" cy="170" r="140" fill="url(#halo)"/>
+<!-- rising points of light -->
+<g fill="#f1d98f">
+<circle class="sp" cx="196" cy="150" r="2.4"/>
+<circle class="sp" cx="214" cy="160" r="1.6" style="animation-delay:-2.5s"/>
+<circle class="sp" cx="184" cy="170" r="1.8" style="animation-delay:-5s"/>
+<circle class="sp" cx="206" cy="140" r="1.3" style="animation-delay:-7.5s"/>
+<circle class="sp" cx="222" cy="120" r="2" style="animation-delay:-3.7s"/>
+<circle class="sp" cx="178" cy="128" r="1.4" style="animation-delay:-8.7s"/>
+</g>
+<g fill="#f3e6cc" opacity=".8">
+<circle cx="230" cy="96" r="1.6"/><circle cx="172" cy="84" r="1.2"/><circle cx="208" cy="62" r="1"/>
+</g>
+<!-- smoke wisp when the flame gutters -->
+<path class="wisp" d="M200 178 C194 160 208 150 200 132 C194 120 202 112 200 104" fill="none" stroke="#f3e6cc" stroke-width="1.5" stroke-linecap="round"/>
+<!-- holder -->
+<path d="M262 306 C292 300 296 326 266 320" fill="none" stroke="#d9b45a" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="200" cy="308" rx="66" ry="12" fill="#d9b45a"/>
+<ellipse cx="200" cy="304" rx="60" ry="9" fill="#5a0a1a"/>
+<ellipse cx="200" cy="304" rx="60" ry="9" fill="none" stroke="#f1d98f" stroke-width="1.5"/>
+<path d="M150 318 Q200 330 250 318" fill="none" stroke="#f1d98f" stroke-width="1" opacity=".6" stroke-linecap="round"/>
+<path d="M110 350 Q200 336 290 350" fill="none" stroke="#d9b45a" stroke-width="1.5" stroke-linecap="round" opacity=".35"/>
+<!-- candle -->
+<path d="M176 212 H224 V304 Q200 309 176 304 Z" fill="url(#wax)"/>
+<path d="M176 212 Q188 208 200 212 Q212 216 224 212 V224 Q222 234 219 226 Q217 218 212 222 V238 Q210 246 207 238 V222 Q196 218 190 222 Q188 232 185 224 Q182 218 176 220 Z" fill="#f3e6cc"/>
+<path d="M176 212 V304 M224 212 V304" stroke="#d9b45a" stroke-width="1.5" opacity=".6"/>
+<path d="M200 212 V197" stroke="#06101f" stroke-width="2.5" stroke-linecap="round"/>
+<!-- flame -->
+<g class="fl">
+<path d="M200 128 C210 150 218 166 216 182 C214 194 207 200 200 200 C193 200 186 194 184 182 C182 166 190 150 200 128 Z" fill="#d9b45a"/>
+<path d="M200 150 C206 164 210 174 209 184 C208 192 204 196 200 196 C196 196 192 192 191 184 C190 174 194 164 200 150 Z" fill="#f1d98f"/>
+<path d="M200 178 C203 184 204 190 200 195 C196 190 197 184 200 178 Z" fill="#1d4e89" opacity=".8"/>
+</g>
+</svg>

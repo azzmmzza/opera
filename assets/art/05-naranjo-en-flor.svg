@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs>
+<radialGradient id="bg" cx="55%" cy="40%" r="75%"><stop offset="0" stop-color="#0c2347"/><stop offset="1" stop-color="#06101f"/></radialGradient>
+<radialGradient id="or" cx="38%" cy="35%" r="70%"><stop offset="0" stop-color="#f1d98f"/><stop offset=".6" stop-color="#d9b45a"/><stop offset="1" stop-color="#d9b45a" stop-opacity=".8"/></radialGradient>
+<path id="p" d="M0 0C-8-5-9-19-1-25 1-26 3-25 4-23 9-17 7-5 0 0z"/>
+<g id="fl">
+<use href="#p" fill="#f3e6cc"/><use href="#p" fill="#f3e6cc" transform="rotate(72)"/><use href="#p" fill="#f3e6cc" transform="rotate(144)"/><use href="#p" fill="#f3e6cc" transform="rotate(216)"/><use href="#p" fill="#f3e6cc" transform="rotate(288)"/>
+<path d="M0 0l-3-11M0 0l5-10M0 0l10-4M0 0l-10-3M0 0l2 11M0 0l-8 7" stroke="#d9b45a" stroke-width="1.2" stroke-linecap="round"/>
+<g fill="#d9b45a"><circle cx="-3" cy="-11" r="1.6"/><circle cx="5" cy="-10" r="1.6"/><circle cx="10" cy="-4" r="1.6"/><circle cx="-10" cy="-3" r="1.6"/><circle cx="2" cy="11" r="1.6"/><circle cx="-8" cy="7" r="1.6"/></g>
+<circle r="4" fill="#f1d98f"/>
+</g>
+<g id="lf"><path d="M0 0C12-14 36-16 56-4 36 8 14 10 0 0z"/><path d="M4-1C20-5 36-6 50-4" fill="none" stroke-width="1"/></g>
+</defs>
+<style>
+.g:not([fill]){fill:none}
+.g{stroke:#d9b45a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lf{fill:#1d4e89;stroke:#d9b45a;stroke-width:1.4;stroke-linejoin:round}
+.lf2{fill:#0c2347}
+.op{transform-box:fill-box;transform-origin:center;animation:open 9s ease-in-out infinite}
+@keyframes open{0%,100%{transform:scale(.82) rotate(-8deg)}40%,70%{transform:scale(1) rotate(0)}}
+.fall{animation:fall 10s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes fall{0%{opacity:0;transform:translate(-14px,-96px) rotate(-30deg)}10%{opacity:1;transform:translate(-14px,-96px) rotate(-30deg)}
+35%{transform:translate(18px,-40px) rotate(40deg)}60%{transform:translate(-10px,20px) rotate(120deg)}85%{opacity:1;transform:translate(14px,70px) rotate(200deg)}100%{opacity:0;transform:translate(0,96px) rotate(250deg)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="400" height="400" fill="url(#bg)"/>
+<circle cx="200" cy="200" r="166" class="g" stroke-width="1" opacity=".25"/>
+<!-- branch -->
+<path class="g" stroke-width="3" d="M-10 336C60 306 122 256 180 214c50-36 104-66 170-104"/>
+<path class="g" stroke-width="2.2" d="M124 254c-4-30-14-54-30-74M236 176c18-26 22-50 14-70M292 144c8 20 10 40 8 58M180 214c-20-10-42-12-66-6"/>
+<!-- leaves -->
+<g transform="translate(150 234) rotate(170) scale(1.25)"><use href="#lf" class="lf lf2"/></g>
+<g transform="translate(206 194) rotate(60) scale(1.25)"><use href="#lf" class="lf"/></g>
+<g transform="translate(110 222) rotate(-120) scale(1.25)"><use href="#lf" class="lf"/></g>
+<g transform="translate(262 160) rotate(-40) scale(1.25)"><use href="#lf" class="lf lf2"/></g>
+<g transform="translate(320 126) rotate(30) scale(1.25)"><use href="#lf" class="lf"/></g>
+<g transform="translate(60 304) rotate(-60) scale(1.25)"><use href="#lf" class="lf lf2"/></g>
+<g transform="translate(244 130) rotate(-150) scale(1.25)"><use href="#lf" class="lf"/></g>
+<!-- fruit -->
+<circle cx="300" cy="224" r="22" fill="url(#or)"/>
+<path class="g" stroke="#f1d98f" stroke-width="1.5" opacity=".8" d="M286 214a16 16 0 0 1 10-8"/>
+<path class="g" stroke-width="1.6" d="M300 202v-4"/>
+<!-- blossoms -->
+<g transform="translate(94 176) scale(1.05)"><g class="op"><use href="#fl"/></g></g>
+<g transform="translate(250 104)"><g class="op" style="animation-delay:-3s"><use href="#fl"/></g></g>
+<g transform="translate(184 212) scale(1.25)"><g class="op" style="animation-delay:-1.5s"><use href="#fl"/></g></g>
+<g transform="translate(348 108) scale(.9)"><g class="op" style="animation-delay:-5s"><use href="#fl"/></g></g>
+<g transform="translate(112 206) scale(.8)"><g class="op" style="animation-delay:-6.5s"><use href="#fl"/></g></g>
+<!-- buds -->
+<ellipse cx="300" cy="140" rx="5" ry="8" fill="#f3e6cc" transform="rotate(20 300 140)"/>
+<ellipse cx="128" cy="248" rx="4.5" ry="7" fill="#f3e6cc" transform="rotate(-30 128 248)"/>
+<!-- drifting petal -->
+<g transform="translate(206 300)"><use href="#p" class="fall" fill="#f3e6cc"/></g>
+</svg>
