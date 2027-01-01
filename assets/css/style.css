@@ -225,8 +225,15 @@ section{position:relative;padding:130px 0}
 
 /* ---------- contact ---------- */
 .contact{background:var(--paper2)}
-.mail{display:inline-block;font-family:var(--es);font-weight:600;font-size:clamp(1.3rem,3.4vw,2rem);color:var(--wine);text-decoration:none;border-bottom:2px solid var(--rose);margin:10px 0 18px;transition:color .3s}
-.mail:hover{color:var(--rose)}
+.mail{display:inline-flex;flex-direction:column;align-items:center;gap:12px;margin:14px 0 22px;text-decoration:none;color:var(--ink)}
+.mail__env{width:150px;height:auto;transform:rotate(-3deg);transition:transform .45s var(--ease)}
+.mail__flap{transform-origin:76px 4px;transition:transform .45s var(--ease)}
+.mail__seal{transition:transform .45s var(--ease);transform-origin:77px 58px}
+.mail:hover .mail__env,.mail:focus-visible .mail__env{transform:rotate(0) translateY(-4px)}
+.mail:hover .mail__seal,.mail:focus-visible .mail__seal{transform:scale(1.12) rotate(-8deg)}
+.mail__label{display:flex;flex-direction:column;align-items:center;font-family:var(--ja);font-weight:800;letter-spacing:.2em;font-size:1.05rem;border-bottom:2px solid var(--rose);padding:0 .2em 4px}
+.mail__label small{font-family:var(--es);font-style:italic;font-weight:600;letter-spacing:.06em;font-size:.9rem;color:var(--rose)}
+.mail:focus-visible{outline:2px dashed var(--rose);outline-offset:8px}
 
 /* ---------- footer ---------- */
 .footer{text-align:center;padding:60px 20px 110px;background:var(--ink);color:var(--paper)}

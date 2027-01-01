@@ -159,3 +159,10 @@
     lb.addEventListener('click', e => { if (e.target === lb || e.target.closest('.lightbox__close')) lb.close(); });
   }
 })();
+
+// Contact: the address is not in the page as text; the mail link is assembled on click.
+document.querySelectorAll('.mail[data-u]').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault();
+  const r = v => [...v].reverse().join('');
+  location.href = 'mailto:' + r(a.dataset.u) + '@' + r(a.dataset.d);
+}));
